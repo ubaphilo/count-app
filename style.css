@@ -1,0 +1,24 @@
+.countLabel{
+    margin: 3rem;
+}
+
+.btn{
+    background-color:rgba(61, 177, 15, 0.863) ;
+    color: white;
+    border-radius: 5px;
+    text-align: center;
+}
+main{
+    text-align: center;
+    
+}
+label{
+    font-size: 5rem;
+}
+.btn input{
+    width:20px;
+    margin-right: 0.6rem;
+    background-color: rgb(8, 8, 8);
+    color: aliceblue;
+    
+}
